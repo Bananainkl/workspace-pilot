@@ -1,0 +1,95 @@
+name: WorkspacePilot
+options:
+  bundleIdPrefix: com.workspacepilot
+  deploymentTarget:
+    iOS: "26.0"
+settings:
+  base:
+    MARKETING_VERSION: "3.7.1"
+    CURRENT_PROJECT_VERSION: "51"
+    FLUTTER_BUILD_NAME: "$(MARKETING_VERSION)"
+    FLUTTER_BUILD_NUMBER: "$(CURRENT_PROJECT_VERSION)"
+targets:
+  WorkspacePilot:
+    type: application
+    platform: iOS
+    deploymentTarget: "26.0"
+    scheme:
+      testTargets:
+        - WorkspacePilotTests
+    sources:
+      - path: WorkspacePilot
+        excludes: [Services/GeneratedRelayConfig.swift]
+      - path: WorkspacePilot/Services/GeneratedRelayConfig.swift
+        type: file
+      - path: ../app/ios/CompanionWidget/LiveActivityShared.swift
+      - path: ../app/ios/ShareExtension/ShareInbox.swift
+    preBuildScripts:
+      - name: Generate Relay Config
+        outputFiles:
+          - "$(SRCROOT)/WorkspacePilot/Services/GeneratedRelayConfig.swift"
+        script: |
+          case "$SDK_NAME" in
+            iphoneos27.2|iphonesimulator27.2|iphoneos27.2.*|iphonesimulator27.2.*|iphoneos27.3|iphonesimulator27.3|iphoneos27.3.*|iphonesimulator27.3.*) ;;
+            *) echo "error: Workspace Pilot requires iOS SDK 27.2 or 27.3 (selected $SDK_NAME)"; exit 1 ;;
+          esac
+          python3 "${SRCROOT}/scripts/generate_relay_config.py"
+        basedOnDependencyAnalysis: false
+    postBuildScripts:
+    dependencies:
+      - target: WorkspacePilotLive
+      - sdk: AppIntents.framework
+      - sdk: Accelerate.framework
+      - sdk: libsqlite3.tbd
+      - sdk: libz.tbd
+    settings:
+      base:
+        PRODUCT_NAME: "WorkspacePilot"
+        PRODUCT_MODULE_NAME: WorkspacePilot
+        PRODUCT_BUNDLE_IDENTIFIER: com.workspacepilot.app
+        INFOPLIST_FILE: WorkspacePilot/Resources/Info.plist
+        SWIFT_VERSION: "6.0"
+        CODE_SIGN_STYLE: "Automatic"
+        CODE_SIGNING_REQUIRED: "YES"
+        CODE_SIGNING_ALLOWED: "YES"
+        CODE_SIGN_IDENTITY: "Apple Development"
+        GENERATE_INFOPLIST_FILE: "NO"
+        ENABLE_USER_SCRIPT_SANDBOXING: "NO"
+        ASSETCATALOG_COMPILER_APPICON_NAME: "AppIcon"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SUPPORTS_MACCATALYST: "NO"
+        SWIFT_STRICT_CONCURRENCY: "complete"
+  WorkspacePilotTests:
+    type: bundle.unit-test
+    platform: iOS
+    deploymentTarget: "26.0"
+    sources:
+      - path: WorkspacePilotTests
+    dependencies:
+      - target: WorkspacePilot
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.workspacepilot.app.tests
+        SWIFT_VERSION: "6.0"
+        GENERATE_INFOPLIST_FILE: "YES"
+        CODE_SIGN_STYLE: "Automatic"
+  WorkspacePilotLive:
+    type: app-extension
+    platform: iOS
+    deploymentTarget: "26.0"
+    sources:
+      - path: ../app/ios/CompanionWidget/LiveActivityShared.swift
+      - path: ../app/ios/CompanionWidget/LiveActivityWidget.swift
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.workspacepilot.app.live
+        INFOPLIST_FILE: ../app/ios/CompanionWidget/Info.plist
+        SWIFT_VERSION: "5.0"
+        SWIFT_ACTIVE_COMPILATION_CONDITIONS: "$(inherited) WORKSPACE_PILOT_NATIVE"
+        APPLICATION_EXTENSION_API_ONLY: YES
+        TARGETED_DEVICE_FAMILY: "1,2"
+        SKIP_INSTALL: YES
+        CODE_SIGN_STYLE: "Automatic"
+        CODE_SIGNING_REQUIRED: "YES"
+        CODE_SIGNING_ALLOWED: "YES"
+        CODE_SIGN_IDENTITY: "Apple Development"

@@ -1,0 +1,7 @@
+{
+  "name": "xlsx",
+  "files": {
+    "SKILL.md": "SKILL.md",
+    "xlsx_builder.py": "scripts/xlsx_builder.py"
+  }
+}

@@ -1,0 +1,13 @@
+name: workspace_pilot_agent_core
+description: >-
+  Engine-agnostic pure-Dart protocol contracts for Workspace Pilot v2.0 supporting
+  DSH, OpenAI Codex (app-server JSON-RPC 2.0), and NousResearch Hermes Agent.
+version: 0.1.0
+publish_to: none
+
+environment:
+  sdk: ^3.11.0
+
+dev_dependencies:
+  lints: ^6.0.0
+  test: ^1.26.0

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 13-17 Material You themed-icon monochrome layer: minimalist seated cat line-art centered in 66dp safe circle. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer seated cat silhouette (ears, head, back, base) -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3.2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M41,45 L43,32 L50,39 C52.6,38.4 55.4,38.4 58,39 L65,32 L67,45 C69.5,48.2 70.5,52.2 69.5,56 C70.5,63.5 67.5,73.5 60,75 L46,75 C39.5,73.5 37.5,63.5 38.5,56 C37.5,52.2 38.5,48.2 41,45 Z" />
+    <!-- Serene curved closed eyes -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"
+        android:pathData="M46.5,50 C48,51.8 50,51.8 51.5,50 M56.5,50 C58,51.8 60,51.8 61.5,50" />
+    <!-- Minimalist curled tail -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3.0"
+        android:strokeLineCap="round"
+        android:pathData="M67.5,71 C74,69 75,62 71.5,58" />
+    <!-- Tiny whiskers -->
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="2.2"
+        android:strokeLineCap="round"
+        android:pathData="M39,53 L34.5,52 M39,56 L34.5,57 M69,53 L73.5,52 M69,56 L73.5,57" />
+</vector>

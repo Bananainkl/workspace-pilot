@@ -1,0 +1,110 @@
+{
+  "kbSettingsTitle": "Knowledge Base",
+  "kbSettingsSubtitle": "Use your own project knowledge base and materials",
+  "kbProjectMode": "Project knowledge mode",
+  "kbProjectModeDesc": "Search the configured project knowledge base with each question and attach relevant sources",
+  "kbSourceSection": "Knowledge base sources",
+  "kbSourceBuiltin": "Built-in knowledge base",
+  "kbSourceBuiltinDesc": "Available only when the maintainer configures and packages their own materials",
+  "kbSourceExternal": "External knowledge base",
+  "kbSourceExternalDesc": "Read an SQLite file on the device (supports FTS5 chunk indexing)",
+  "kbStatusReady": "Ready",
+  "kbStatusMissingAsset": "Built-in KB not bundled",
+  "kbStatusNotReady": "Not configured",
+  "kbExtractChecking": "Checking built-in knowledge base…",
+  "kbExtractLoading": "Reading bundled archive…",
+  "kbExtractDecompressing": "Unpacking full knowledge base in background…",
+  "kbExtractVerifying": "Building FTS5 index & verifying database…",
+  "kbExtractRetry": "Retry extraction",
+  "kbExtractNow": "Extract now",
+  "kbPermissionSection": "File access",
+  "kbAllFilesTitle": "All files access",
+  "kbAllFilesGranted": "Granted. External SQLite files can be read in place without copying.",
+  "kbAllFilesMissing": "Not granted. Android requires All files access to read an external KB path directly.",
+  "kbAllFilesGrant": "Grant access",
+  "kbAllFilesRecheck": "Refresh",
+  "kbExternalSection": "External KB file",
+  "kbExternalPathLabel": "Database file path",
+  "kbExternalPathHint": "/storage/emulated/0/WorkspacePilot/project-knowledge.sqlite",
+  "kbBrowseFile": "Browse device",
+  "kbPickFileImport": "Choose & import file",
+  "kbValidatePath": "Validate",
+  "kbValidating": "Validating database…",
+  "kbValidationValid": "Validated",
+  "kbValidationFailed": "Validation failed",
+  "kbFormatFull": "Fully indexed (FTS5 chunks)",
+  "kbFormatCompact": "Compact scan",
+  "kbStatsLine": "{format} · {docs} docs · {chunks} chunks · {size}",
+  "@kbStatsLine": {
+    "placeholders": {
+      "format": {
+        "type": "String"
+      },
+      "docs": {
+        "type": "String"
+      },
+      "chunks": {
+        "type": "String"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "kbStatsCompactLine": "{format} · {docs} docs · {size}",
+  "@kbStatsCompactLine": {
+    "placeholders": {
+      "format": {
+        "type": "String"
+      },
+      "docs": {
+        "type": "String"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "kbTestSection": "Test search",
+  "kbTestHint": "Enter a question to search the configured project materials",
+  "kbTestRun": "Search",
+  "kbTestEmpty": "No matching excerpts found",
+  "kbTestNeedReady": "Enable and prepare a knowledge base first",
+  "kbPickerTitle": "Select knowledge base",
+  "kbPickerParentDir": "Parent folder",
+  "kbPickerEmptyDir": "No subfolders or .sqlite / .db files here",
+  "kbPickerSelectCurrent": "Select",
+  "kbBubbleCitedCount": "Project knowledge base · {count} excerpts",
+  "@kbBubbleCitedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "kbSourcesSheetTitle": "Cited knowledge base sources",
+  "kbComposerBadgeBuiltin": "Project knowledge base",
+  "kbComposerBadgeExternal": "External project knowledge base",
+  "kbPlusToggleTitle": "Project knowledge base",
+  "kbPlusConfigure": "Settings",
+  "kbNoticeMissingAsset": "Built-in KB is not bundled; sent prompt as-is",
+  "kbNoticeNotReady": "Project knowledge base is not ready yet; sent prompt as-is",
+  "kbNoticeTimeout": "Knowledge base search timed out; sent prompt as-is",
+  "kbNoticeReadFailed": "Failed to read knowledge base; sent prompt as-is",
+  "searchKwKnowledgeBase": "knowledge base,project materials,external kb,sqlite,fts,search",
+  "kbCorpusSection": "Project source files",
+  "kbCorpusTitle": "Cloud access / Offline file pack",
+  "kbCorpusDesc": "Configure cloud access and offline downloads for an encrypted project file pack. Use only materials you are authorized to process.",
+  "kbCorpusIdle": "Cloud access ready (tap to download offline)",
+  "kbCorpusUnconfigured": "No project file pack is configured in this build",
+  "kbCorpusFetching": "Fetching file manifest…",
+  "kbCorpusDownloading": "Downloading file parts…",
+  "kbCorpusPaused": "Paused (resumable)",
+  "kbCorpusVerifying": "Verifying files…",
+  "kbCorpusReady": "Ready offline",
+  "kbCorpusError": "Download error",
+  "kbCorpusDownload": "Download offline pack",
+  "kbCorpusResume": "Resume download",
+  "kbCorpusPause": "Pause",
+  "kbCorpusDelete": "Delete offline pack"
+}

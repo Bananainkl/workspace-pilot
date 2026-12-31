@@ -1,0 +1,110 @@
+{
+  "kbSettingsTitle": "知识库",
+  "kbSettingsSubtitle": "使用自己的项目知识库与资料",
+  "kbProjectMode": "项目知识库模式",
+  "kbProjectModeDesc": "开启后每次提问自动检索已配置的项目知识库，并附上相关来源",
+  "kbSourceSection": "知识库来源",
+  "kbSourceBuiltin": "内置知识库",
+  "kbSourceBuiltinDesc": "仅在维护者配置并打包自有资料后可用",
+  "kbSourceExternal": "外部知识库",
+  "kbSourceExternalDesc": "读取设备上的 SQLite 文件（支持 FTS5 分块索引）",
+  "kbStatusReady": "已就绪",
+  "kbStatusMissingAsset": "内置知识库未打包",
+  "kbStatusNotReady": "未配置",
+  "kbExtractChecking": "正在检查内置知识库…",
+  "kbExtractLoading": "正在读取内置压缩包…",
+  "kbExtractDecompressing": "正在后台解压完整知识库…",
+  "kbExtractVerifying": "正在建立 FTS5 全文索引并校验…",
+  "kbExtractRetry": "重新解压",
+  "kbExtractNow": "立即解压",
+  "kbPermissionSection": "文件访问权限",
+  "kbAllFilesTitle": "所有文件访问权限",
+  "kbAllFilesGranted": "已授权，可直接原地读取设备上的外部 SQLite 文件",
+  "kbAllFilesMissing": "未授权，Android 需要开启「所有文件访问权限」才能直接读取设备中的知识库",
+  "kbAllFilesGrant": "前往授权",
+  "kbAllFilesRecheck": "刷新权限",
+  "kbExternalSection": "外部知识库文件",
+  "kbExternalPathLabel": "数据库文件路径",
+  "kbExternalPathHint": "/storage/emulated/0/WorkspacePilot/project-knowledge.sqlite",
+  "kbBrowseFile": "浏览设备文件",
+  "kbPickFileImport": "选择并导入文件",
+  "kbValidatePath": "校验路径",
+  "kbValidating": "正在校验数据库…",
+  "kbValidationValid": "校验通过",
+  "kbValidationFailed": "校验失败",
+  "kbFormatFull": "完整索引版（FTS5 分块）",
+  "kbFormatCompact": "精简扫描版",
+  "kbStatsLine": "{format} · {docs} 篇文档 · {chunks} 个分块 · {size}",
+  "@kbStatsLine": {
+    "placeholders": {
+      "format": {
+        "type": "String"
+      },
+      "docs": {
+        "type": "String"
+      },
+      "chunks": {
+        "type": "String"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "kbStatsCompactLine": "{format} · {docs} 篇文档 · {size}",
+  "@kbStatsCompactLine": {
+    "placeholders": {
+      "format": {
+        "type": "String"
+      },
+      "docs": {
+        "type": "String"
+      },
+      "size": {
+        "type": "String"
+      }
+    }
+  },
+  "kbTestSection": "试搜索",
+  "kbTestHint": "输入问题以搜索已配置的项目资料",
+  "kbTestRun": "搜索",
+  "kbTestEmpty": "未检索到匹配片段",
+  "kbTestNeedReady": "请先启用并确保当前知识库已就绪",
+  "kbPickerTitle": "选择知识库文件",
+  "kbPickerParentDir": "上一级目录",
+  "kbPickerEmptyDir": "当前目录下没有子文件夹或 .sqlite / .db 文件",
+  "kbPickerSelectCurrent": "使用",
+  "kbBubbleCitedCount": "已引用项目知识库 · {count} 段",
+  "@kbBubbleCitedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "kbSourcesSheetTitle": "引用的知识库来源",
+  "kbComposerBadgeBuiltin": "项目知识库",
+  "kbComposerBadgeExternal": "外部项目知识库",
+  "kbPlusToggleTitle": "项目知识库",
+  "kbPlusConfigure": "配置",
+  "kbNoticeMissingAsset": "内置知识库未打包，本次直接发送提问",
+  "kbNoticeNotReady": "项目知识库尚未就绪，本次直接发送提问",
+  "kbNoticeTimeout": "知识库检索超时，本次直接发送提问",
+  "kbNoticeReadFailed": "知识库读取失败，本次直接发送提问",
+  "searchKwKnowledgeBase": "知识库,项目资料,外部知识库,sqlite,fts,检索",
+  "kbCorpusSection": "项目原始文件包",
+  "kbCorpusTitle": "云端按需 / 离线文件包",
+  "kbCorpusDesc": "可配置加密项目文件包的云端读取与离线下载。仅使用有权处理的资料。",
+  "kbCorpusIdle": "云端按需就绪（点击下载离线包）",
+  "kbCorpusUnconfigured": "当前构建未配置项目文件包",
+  "kbCorpusFetching": "正在获取文件清单…",
+  "kbCorpusDownloading": "正在下载文件分卷…",
+  "kbCorpusPaused": "已暂停（支持断点续传）",
+  "kbCorpusVerifying": "正在校验文件…",
+  "kbCorpusReady": "已离线就绪",
+  "kbCorpusError": "下载出错",
+  "kbCorpusDownload": "下载离线包",
+  "kbCorpusResume": "继续下载",
+  "kbCorpusPause": "暂停",
+  "kbCorpusDelete": "删除离线包"
+}

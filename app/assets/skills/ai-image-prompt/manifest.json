@@ -1,0 +1,8 @@
+{
+  "name": "ai-image-prompt",
+  "files": {
+    "SKILL.md": "SKILL.md",
+    "prompt-formulas.md": "references/prompt-formulas.md",
+    "generate_image.mjs": "scripts/generate_image.mjs"
+  }
+}

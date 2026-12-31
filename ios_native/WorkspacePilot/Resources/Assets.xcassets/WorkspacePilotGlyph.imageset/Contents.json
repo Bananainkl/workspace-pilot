@@ -1,0 +1,12 @@
+{
+  "images" : [
+    {
+      "filename" : "workspace_pilot_icon_glyph.png",
+      "idiom" : "universal"
+    }
+  ],
+  "info" : {
+    "author" : "xcode",
+    "version" : 1
+  }
+}

@@ -1,0 +1,7 @@
+{
+  "name": "docx",
+  "files": {
+    "SKILL.md": "SKILL.md",
+    "docx_builder.py": "scripts/docx_builder.py"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "pure-code-video",
+  "files": {
+    "SKILL.md": "SKILL.md",
+    "engine-benchmarks.md": "references/engine-benchmarks.md",
+    "prompt-templates.md": "references/prompt-templates.md",
+    "check_env.py": "scripts/check_env.py",
+    "render_card.mjs": "scripts/render_card.mjs",
+    "make_qa_sheet.py": "scripts/make_qa_sheet.py"
+  }
+}

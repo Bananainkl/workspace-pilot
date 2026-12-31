@@ -1,0 +1,7 @@
+{
+  "name": "pptx",
+  "files": {
+    "SKILL.md": "SKILL.md",
+    "pptx_builder.py": "scripts/pptx_builder.py"
+  }
+}
